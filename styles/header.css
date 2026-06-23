@@ -1,0 +1,113 @@
+.header {
+   height: 55px;
+
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+}
+
+.left-section {
+   display: flex;
+   align-items: center;
+}
+
+.humburger-menu {
+   margin-left: 10px;
+   margin-right: 30px;
+   height: 25px;
+}
+
+.youtube-logo {
+   height: 23px;
+}
+
+.midle-section {
+   flex: 1;
+
+   margin-left: 70px;
+   margin-right: 35px;
+
+   display: flex;
+   align-items: center;
+}
+
+.search-bar {
+   flex: 1;
+   padding: 12px 18px;
+   font-size: 16px;
+   border: 1px solid rgb(186, 186, 186);
+   border-radius: 40px 0 0 40px;
+   box-shadow: inset 1px 2px 5px rgb(0, 0, 0, 0.05);
+}
+
+.search-button {
+   height: 45px;
+   width: 70px;
+   border: 1px solid rgb(186, 186, 186);
+   border-radius: 0 40px 40px 0;
+   margin-right: 15px;
+   margin-left: -2px;
+}
+
+.search-icon{
+   height: 23px;
+   margin-top: 4px;
+   height: 23px;
+   margin-top: 4px;
+   
+}
+.voice-button {
+   height: 45px;
+   width: 45px;
+   border: none;
+   border-radius: 40px;
+   
+}
+
+.voice-icon {
+   height: 23px;
+   margin-top: 4px;
+   height: 23px;
+   margin-top: 4px;
+   
+}
+
+.voice-icon {
+   height: 23px;
+   margin-top: 4px;
+}
+
+.right-section {
+   width: 200px;
+   
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+
+.create-video-button {
+   padding: 10px 15px;
+   display: flex;
+   align-items: center;
+   height: 45px;
+   border: none;
+   border-radius: 40px;
+}
+
+.plus-icon {
+   margin-right: 12px;
+   height: 23px;
+}
+
+.button-description {
+   font-size: 14px;
+   font-weight: bold;
+}
+
+.notification-icon {
+   height: 30px;
+}
+.current-user-picture {
+   height: 35px;
+   border-radius: 25px;
+}
